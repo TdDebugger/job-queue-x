@@ -1,0 +1,26 @@
+{
+  "name": "job-queue-x",
+  "version": "1.0.0",
+  "description": "Lightweight distributed background task engine featuring priority queuing, concurrent worker execution, exponential backoff retries, and a Dead-Letter Queue (DLQ) for fault-tolerant async processing.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/TdDebugger/job-queue-x.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/TdDebugger/job-queue-x/issues"
+  },
+  "homepage": "https://github.com/TdDebugger/job-queue-x#readme",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
