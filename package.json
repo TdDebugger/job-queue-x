@@ -4,7 +4,10 @@
   "description": "Lightweight distributed background task engine featuring priority queuing, concurrent worker execution, exponential backoff retries, and a Dead-Letter Queue (DLQ) for fault-tolerant async processing.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "demo": "npm run build && node dist/index.js",
+    "test": "vitest run"
   },
   "repository": {
     "type": "git",
