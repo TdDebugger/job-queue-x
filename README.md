@@ -17,21 +17,13 @@ I built job-queue-x to decouple time-consuming workloads from main application r
 Show Code
 Download diagram SVG
 
-🛠️ Tech Stack
-
-(Update these to match your exact implementation)
-• Language: Go / Python / Node.js / Rust
-• Broker / Storage Backend: Redis / PostgreSQL / SQLite
-• Serialization: JSON / MessagePack
-• Containerization: Docker & Docker Compose
-
 🚀 Getting Started
 
 
 1. Clone the Repository
 
 bash
-git clone https://github.com/your-username/job-queue-x.git
+git clone https://github.com/TdDebugger/job-queue-x.git
 cd job-queue-x
 Use code with caution.
 
